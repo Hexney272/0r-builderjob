@@ -56,7 +56,7 @@ return {
                 vehicles = { { model = "edwmixer" } },
 
                 rewards = {
-                    money = { min = 2500, max = 5000 },
+                    money = { min = 15000, max = 30000 },
                     experience = { min = 100, max = 200 },
                 },
 
@@ -65,11 +65,11 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked on leader's map to get the mixer vehicle.",
-                            "Go to the marked work zone to set up safety equipment.",
-                            "Get the equipment from the mixer vehicle with target.",
-                            "Place the equipment at the marked locations on the map.",
-                            "Complete the safety setup before proceeding to concrete work.",
+                            "Menj a térképen jelölt helyre a csapatvezetőnél a mixer járműért.",
+                            "Menj a jelölt munkaterületre a biztonsági felszerelések telepítéséhez.",
+                            "Vedd fel a felszerelést a mixer járműből a target-tel.",
+                            "Helyezd el a felszerelést a térképen jelölt helyekre.",
+                            "Fejezd be a biztonsági beállítást mielőtt a betonmunkához kezdenél.",
                         },
 
                         objects = {
@@ -160,7 +160,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 2500, max = 5000 },
+                    money = { min = 15000, max = 30000 },
                     experience = { min = 100, max = 200 },
                 },
 
@@ -232,9 +232,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked broken fire hydrants.",
-                            "Use Target to pick up the hydrants and place them at the specified points.",
-                            "After placing all the hydrants, step will be complete.",
+                            "Menj a jelölt meghibásodott tűzcsapokhoz.",
+                            "Használd a Target-et a tűzcsapok felvételéhez és a kijelölt pontokra helyezéséhez.",
+                            "Miután minden tűzcsapot elhelyeztél, a lépés teljesítve lesz.",
                         },
 
                         objects = {
@@ -275,7 +275,7 @@ return {
                 vehicles = { { model = "burrito" } },
 
                 rewards = {
-                    money = { min = 2500, max = 5000 },
+                    money = { min = 15000, max = 30000 },
                     experience = { min = 100, max = 200 },
                 },
 
@@ -284,9 +284,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked on leader's map to get the van.",
-                            "Go to the marked work zone to get the pipes from the van and place them one by one.",
-                            "After placing all the pipes, proceed to the next step.",
+                            "Menj a csapatvezető térképén jelölt helyre a furgonért.",
+                            "Menj a jelölt munkaterületre és vedd ki a csöveket a furgonból egyenként.",
+                            "Miután minden csövet elhelyeztél, haladj a következő lépésre.",
                         },
 
                         objects = {
@@ -319,9 +319,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked on leader's map to get the van.",
-                            "Go to the marked work zone to get the pipes from the van and place them one by one.",
-                            "After placing all the pipes, proceed to the next step.",
+                            "Menj a csapatvezető térképén jelölt helyre a furgonért.",
+                            "Menj a jelölt munkaterületre és vedd ki a csöveket a furgonból egyenként.",
+                            "Miután minden csövet elhelyeztél, haladj a következő lépésre.",
                         },
 
                         objects = {
@@ -354,9 +354,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked on leader's map to get the van.",
-                            "Go to the marked work zone to get the pipes from the van and place them one by one.",
-                            "After placing all the pipes, proceed to the next step.",
+                            "Menj a csapatvezető térképén jelölt helyre a furgonért.",
+                            "Menj a jelölt munkaterületre és vedd ki a csöveket a furgonból egyenként.",
+                            "Miután minden csövet elhelyeztél, haladj a következő lépésre.",
                         },
 
                         objects = {
@@ -397,7 +397,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 2500, max = 5000 },
+                    money = { min = 15000, max = 30000 },
                     experience = { min = 100, max = 200 },
                 },
 
@@ -406,9 +406,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked broken fire hydrants.",
-                            "Use Target to pick up the hydrants and place them at the specified points.",
-                            "After placing all the hydrants, step will be complete.",
+                            "Menj a jelölt meghibásodott tűzcsapokhoz.",
+                            "Használd a Target-et a tűzcsapok felvételéhez és a kijelölt pontokra helyezéséhez.",
+                            "Miután minden tűzcsapot elhelyeztél, a lépés teljesítve lesz.",
                         },
 
                         objects = {
@@ -476,7 +476,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 4000, max = 7000 },
+                    money = { min = 30000, max = 55000 },
                     experience = { min = 200, max = 400 },
                 },
 
@@ -587,10 +587,10 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked electric box with your vehicle.",
-                            "Use target to pick up the electric box from the marked stacked area.",
-                            "Place the electric box at the marked location.",
-                            "After placing the box, proceed to the next step.",
+                            "Menj a jelölt elektromos dobozhoz a járművel.",
+                            "Használd a target-et az elektromos doboz felvételéhez a jelölt rakásról.",
+                            "Helyezd el az elektromos dobozt a jelölt helyen.",
+                            "Miután elhelyezted a dobozt, haladj a következő lépésre.",
                         },
 
                         objects = {
@@ -639,7 +639,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 4000, max = 7000 },
+                    money = { min = 30000, max = 55000 },
                     experience = { min = 200, max = 400 },
                 },
 
@@ -789,7 +789,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 4000, max = 7000 },
+                    money = { min = 30000, max = 55000 },
                     experience = { min = 200, max = 400 },
                 },
 
@@ -919,7 +919,7 @@ return {
                 vehicles = { { model = "edwmixer" } },
 
                 rewards = {
-                    money = { min = 2500, max = 5000 },
+                    money = { min = 15000, max = 30000 },
                     experience = { min = 100, max = 200 },
                 },
 
@@ -984,7 +984,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 4000, max = 7000 },
+                    money = { min = 30000, max = 55000 },
                     experience = { min = 200, max = 400 },
                 },
 
@@ -1081,7 +1081,7 @@ return {
                 vehicles = { { model = "edwmixer" }, { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 4000, max = 7000 },
+                    money = { min = 30000, max = 55000 },
                     experience = { min = 200, max = 400 },
                 },
 
@@ -1134,9 +1134,9 @@ return {
                     {
                         key = "object_placement",
                         infoTexts = {
-                            "Go to the marked on leader's map to get the van.",
-                            "Go to the marked work zone to get the pipes from the van and place them one by one.",
-                            "After placing all the pipes, proceed to the next step.",
+                            "Menj a csapatvezető térképén jelölt helyre a furgonért.",
+                            "Menj a jelölt munkaterületre és vedd ki a csöveket a furgonból egyenként.",
+                            "Miután minden csövet elhelyeztél, haladj a következő lépésre.",
                         },
 
                         objects = {
@@ -1315,7 +1315,7 @@ return {
                 vehicles = { { model = "bison3" } },
 
                 rewards = {
-                    money = { min = 6000, max = 10000 },
+                    money = { min = 55000, max = 95000 },
                     experience = { min = 300, max = 600 },
                 },
 
@@ -1435,9 +1435,9 @@ return {
                         key = "object_placement",
 
                         infoTexts = {
-                            "Go to the marked on leader's map to get the van.",
-                            "Go to the marked work zone to get the pipes from the van and place them one by one.",
-                            "After placing all the pipes, proceed to the next step.",
+                            "Menj a csapatvezető térképén jelölt helyre a furgonért.",
+                            "Menj a jelölt munkaterületre és vedd ki a csöveket a furgonból egyenként.",
+                            "Miután minden csövet elhelyeztél, haladj a következő lépésre.",
                         },
 
                         objects = {

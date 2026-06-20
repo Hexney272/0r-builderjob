@@ -26,12 +26,23 @@ function server.getPlayerCharacterName(source)
     return nil
 end
 
--- Give money to player
+-- Give money to player (Építész kategória leveling szorzóval, Ft)
 ---@return boolean
 function server.playerAddMoney(source, account, amount)
     local xPlayer = server.getPlayer(source)
     if xPlayer then
-        return xPlayer.Functions.AddMoney(account, tonumber(amount))
+        local finalAmount = tonumber(amount)
+        if GetResourceState('realcity-leveling') == 'started' then
+            -- Építész kategória szorzó alkalmazása
+            finalAmount = exports['realcity-leveling']:ScaleCategoryPay(source, 'builder', finalAmount)
+            -- Építész kategória XP
+            exports['realcity-leveling']:AddCategoryXP(source, 'builder', math.floor(finalAmount * 0.08), 'builder_job')
+            -- Globális XP (kisebb)
+            exports['realcity-leveling']:AddXP(source, math.floor(finalAmount * 0.03), 'builder_job')
+            -- Erő képesség XP (fizikai munka)
+            exports['realcity-leveling']:AddSkillXP(source, 'strength', 2)
+        end
+        return xPlayer.Functions.AddMoney(account, finalAmount)
     end
     return false
 end

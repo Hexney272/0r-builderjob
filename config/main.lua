@@ -6,14 +6,14 @@
 Config = {}
 
 -- Default locale for the script.
-Config.locale = "en"
+Config.locale = "hu"
 
 -- Builder Menu Configuration
 Config.BuilderMenu = {
     -- Command to open the menu.
     openWithCommand = {
         active = true,           -- Set to true to enable command-based menu opening.
-        command = "buildermenu", -- The command used to open the menu.
+        command = "epitomenu", -- The command used to open the menu.
     },
     -- Keybind to open the menu.
     openWithKey = {
@@ -39,9 +39,9 @@ Config.BuilderMenu = {
 
 -- Experience points required for each level.
 Config.Levels = {
-    0, 500, 1500, 3000, 5000, 7500, 10500, 14000, 18000, 22500,
+    0, 800, 2000, 4000, 7000, 11000, 16000, 22000, 30000, 40000,
 }
-Config.XPMultipliersBetweenLevels = { 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 2.0 }
+Config.XPMultipliersBetweenLevels = { 1.0, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.4, 1.5, 1.6 }
 
 -- Info Box Configuration
 Config.InfoBox = {
@@ -56,7 +56,7 @@ Config.ScoreBox = {
 
 -- Money Configuration
 Config.CleanMoney = {
-    isItem = true,        -- Set to true if money is represented as an item, false if it is an account.
+    isItem = false,       -- Set to true if money is represented as an item, false if it is an account.
     itemName = "cash",    -- Name of the money item if isItem is true.
     accountName = "bank", -- Name of the money account if isItem is false.
 }
@@ -83,8 +83,8 @@ Config.JobClothing = {
 }
 
 Config.AvgAwards = {
-    money = "1000-2000", -- Average money awarded per completed task.
-    exp = "200-500",     -- Average experience points awarded per completed task.
+    money = "15000-95000", -- Átlagos jutalom feladatonként (Ft).
+    exp = "100-600",       -- Átlagos tapasztalat feladatonként.
 }
 
 -- Debug Mode

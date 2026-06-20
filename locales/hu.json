@@ -1,0 +1,211 @@
+{
+  "you_do_not_have_permission": "Nincs jogosultságod ehhez a menühöz.",
+  "not_near_employer": "Nem vagy elég közel a munkáltatóhoz.",
+  "employer_name": "Építőipari Kft.",
+  "blips": {
+    "employer": "Munkáltató",
+    "vehicle": "Jármű",
+    "point": "Helyszín"
+  },
+  "lobby": {
+    "you_are_not_leader": "Nem te vagy a csapat vezetője.",
+    "invited_player": "Meghívtad a játékost.",
+    "player_not_available": "A játékos nem elérhető.",
+    "lobby_not_found": "Lobbi nem található.",
+    "lobby_is_full": "A lobbi megtelt.",
+    "joined_lobby": "Csatlakoztál a lobbihoz.",
+    "on_mission": "Ez a lobbi éppen munkán van.",
+    "member_is_cooldown": "%s tagnak még pihenőideje van, nem indíthat feladatot.",
+    "member_returned": "%s visszatért a csapatba.",
+    "member_self_removed": "%s ideiglenesen elhagyta a csapatot.",
+    "player_too_far": "A játékos túl messze van a meghíváshoz."
+  },
+  "tasks": {
+    "start_failed": "A feladat indítása sikertelen, hiba történt.",
+    "party_already_in_task": "A csapat már dolgozik egy feladaton.",
+    "not_enough_players": "Nincs elég játékos a csapatban, legalább %s fő szükséges.",
+    "too_many_players": "Túl sok játékos van a csapatban, maximum %s fő engedélyezett.",
+    "started": "Feladat elkezdődött!",
+    "stopped": "Feladat leállítva!",
+    "no_active_task": "Nincs aktív feladat.",
+    "task_started": "A munka elkezdődött.",
+    "no_scenarios_available": "Jelenleg nincs elérhető feladat.",
+    "task_completed": "Feladat teljesítve!",
+    "step_completed": "Lépés teljesítve!",
+    "all_steps_completed": "Minden lépés teljesítve!",
+    "return_to_employer": "Térj vissza a munkáltatóhoz a jutalmadért.",
+    "leader_can_end_task": "A csapatvezető fejezheti be a feladatot a munkáltatónál.",
+    "all_steps_completed_notify": "Minden lépés kész! Térj vissza a munkáltatóhoz a jutalmadért.",
+    "only_leader_can_complete": "Csak a csapatvezető fejezheti be a feladatot.",
+    "task_not_completed": "A feladat még nincs befejezve.",
+    "task_completed_successfully": "Feladat sikeresen teljesítve! Jutalom megkapva.",
+    "completion_failed": "A feladat befejezése sikertelen.",
+    "reward_received": "Kapott jutalom:",
+    "money_reward": "💰 Fizetés: %s Ft",
+    "experience_reward": "⭐ Tapasztalat: %s XP",
+    "item_reward": "📦 %sx %s",
+    "task_restored_reconnected": "Az előző feladatod visszaállítva. Folytasd ahol abbahagytad!",
+    "task_restored": "Feladat sikeresen visszaállítva!",
+    "easy_task_name": "Könnyű feladat",
+    "medium_task_name": "Közepes feladat",
+    "hard_task_name": "Nehéz feladat"
+  },
+  "object_placement": {
+    "collect_object": "Tárgy felvétele",
+    "place_object": "[E] Tárgy lehelyezése",
+    "object_placing": "Lehelyezés...",
+    "no_available_object_point": "Nincs elérhető lehelyezési pont. (Minden pontot más játékos foglal vagy túl messze van.)"
+  },
+  "pour_concrete": {
+    "press_to_pour_concrete": "Nyomd meg az [E]-t a betonöntéshez.",
+    "already_poured": "Ide már öntöttek betont.",
+    "zone_completed": "Zóna sikeresen kitöltve!",
+    "all_zones_completed": "Minden zóna kitöltve! Lépés teljesítve.",
+    "info_texts": {
+      "1": "Menj a térképen jelölt helyszínekre a mixer járművel.",
+      "2": "Állítsd a mixer hátuljat a pontok közelébe és kezdd el a betonöntést.",
+      "3": "Használd az LSHIFT és LCTRL billentyűket a mixer csövének irányításához, tartsd a jelölt területre.",
+      "4": "Töltsd ki az összes területet, majd haladj a következő lépésre."
+    }
+  },
+  "repair_hydrants": {
+    "repair_hydrant": "Tűzcsap javítása",
+    "repairing_hydrant": "Tűzcsap javítása folyamatban...",
+    "hydrant_repaired": "Tűzcsap sikeresen megjavítva!",
+    "repair_cancelled": "Javítás megszakítva.",
+    "already_repairing": "Már javítasz egy tűzcsapot.",
+    "info_texts": {
+      "1": "Menj a jelölt meghibásodott tűzcsapokhoz.",
+      "2": "Használd a target-et a szivárgó tűzcsapok javításához.",
+      "3": "Javítsd meg az összes sérült tűzcsapot a lépés befejezéséhez."
+    }
+  },
+  "repair_electric_box": {
+    "repair_electric_box": "Elektromos doboz javítása",
+    "repairing_electric_box": "Elektromos kábelezés javítása...",
+    "electric_box_repaired": "Elektromos doboz sikeresen megjavítva!",
+    "info_texts": {
+      "1": "Menj a jelölt elektromos dobozhoz a teherautóval.",
+      "2": "Használd a target-et a doboz kinyitásához és a kábelezés eléréséhez.",
+      "3": "Javítsd meg a doboz belsejében lévő kábelezést a lépés befejezéséhez."
+    }
+  },
+  "building_wall": {
+    "pickup_panel": "Falpanel felvétele",
+    "place_panel": "[E] Falpanel elhelyezése",
+    "panel_placing": "Falpanel elhelyezése...",
+    "nailing_failed": "Szögelés sikertelen! Próbáld újra.",
+    "panel_already_being_placed": "Ezt a falpanelt jelenleg egy másik játékos helyezi el.",
+    "info_texts": {
+      "1": "Menj a jelölt építkezési helyszínre a járművel.",
+      "2": "Használd a target-et falpanelek felvételéhez a jelölt rakásról.",
+      "3": "Helyezd el a falpaneleket a jelölt helyekre.",
+      "4": "Miután minden panelt elhelyeztél, haladj a következő lépésre."
+    }
+  },
+  "pipe_valve_opening": {
+    "open_valve": "Csőszelep nyitása",
+    "opening_valve": "Csőszelep nyitása folyamatban...",
+    "valve_opened": "Csőszelep sikeresen kinyitva!",
+    "opening_cancelled": "Szelep nyitás megszakítva.",
+    "valve_already_opened": "Ez a szelep már nyitva van.",
+    "opening_in_progress": "Szelep nyitás folyamatban...",
+    "info_texts": {
+      "1": "Menj a jelölt csőszelephez.",
+      "2": "Használd a target-et a szelep kinyitásához.",
+      "3": "Nyisd ki a szelepet a lépés befejezéséhez."
+    }
+  },
+  "broken_bridge_repair": {
+    "place_object": "Hídrész elhelyezése",
+    "hammering": "Hídrész kalapálása...",
+    "placement_cancelled": "Elhelyezés megszakítva.",
+    "object_point_already_placed": "Ez a hídrész már el van helyezve.",
+    "object_point_being_placed": "Ezt a hídrészt jelenleg egy másik játékos helyezi el.",
+    "info_texts": {
+      "1": "Menj a jelölt sérült útszakaszhoz és javítsd meg a falakat.",
+      "2": "Javítsd a törött, hiányzó falakat a Target-tel.",
+      "3": "A falak javítása után haladj a következő lépésre."
+    }
+  },
+  "welding": {
+    "press_to_weld": "[E] Hegesztés indítása",
+    "welding_in_progress": "Hegesztés folyamatban...",
+    "welding_failed": "Hegesztés sikertelen! Próbáld újra.",
+    "point_welded": "Hegesztési pont sikeresen elkészült!",
+    "info_texts": {
+      "1": "Menj a jelölt pontokhoz és végezz hegesztést.",
+      "2": "Miután minden pontot meghegesztettél, haladj a következő lépésre.",
+      "3": "A hegesztés befejezése után folytathatod a munkát."
+    }
+  },
+  "employer": {
+    "open_menu": "Menü megnyitása",
+    "complete_task": "Feladat befejezése és jutalom átvétele"
+  },
+  "ui": {
+    "no_license_title": "Nincs jogosultságod ehhez a szkripthez!",
+    "no_license_desc": "Ha frissítetted a 0r_lib szkriptet és még mindig problémát tapasztalsz, kérlek vedd fel velünk a kapcsolatot.",
+    "builder_text": "Építő",
+    "job_text": "Munka",
+    "header_subtext": "Építőipari Vállalat - Építőipari Kft.",
+    "profile_text": "Profil",
+    "profile_name": "Név",
+    "profile_level": "Szint",
+    "profile_exp": "Tapasztalat",
+    "region_text": "Régió",
+    "users_count_text_1_2": "1 - 2 Játékos",
+    "users_count_text_2_4": "2 - 4 Játékos",
+    "users_count_text_3_4": "3 - 4 Játékos",
+    "awards_title": "Jutalmak:",
+    "money_type": "Ft",
+    "exp_text": "XP",
+    "difficulty_easy": "Könnyű",
+    "difficulty_medium": "Közepes",
+    "difficulty_hard": "Nehéz",
+    "players_text": "Játékoslista",
+    "invite_player": "Játékos meghívása",
+    "player_level": "Szint",
+    "start_job": "Munka indítása",
+    "job_details_title": "Munka részletei",
+    "job_details_description": "Végezd el az építkezési feladatokat a csapatoddal pénzért és tapasztalatért. Válassz régiót és nehézségi szintet az induláshoz. Sok sikert!",
+    "invite_request": "Meghívás",
+    "desc_invite_request": "Meghívtak egy lobbihoz való csatlakozásra.",
+    "accept_invite": "Elfogadás",
+    "decline_invite": "Elutasítás",
+    "invited_by": "Meghívó",
+    "builder_job_title": "Építőipari munka",
+    "empty_slot": "Üres hely",
+    "player_source_id": "Játékos azonosító",
+    "stop_job": "Munka leállítása",
+    "region_title": "Régió #1 - Grove Street",
+    "region_description": "Grove Street - Los Santos",
+    "press": "Nyomd meg",
+    "to_expand_info_box": "az info doboz kibontásához",
+    "progress": "Haladás",
+    "progressbar": "Folyamatjelző",
+    "workbench": "Munkapad",
+    "bench": "Pad",
+    "valve_skillbar_title": "Szelep",
+    "valve_skillbar_instructions": "Forgasd a görgetőkerékkel.",
+    "valve_skillbar_description": "Irányítsd a szelepet határozottan és biztonságosan, óvatosan forgatva lépésről lépésre a fogantyú segítségével.",
+    "valve_skillbar_description_long": "Irányítsd a szelepet határozottan és biztonságosan, óvatosan forgatva a fogantyút lépésről lépésre precízen, ügyelve arra, hogy minden forgatás megfelelően kimért és teljesen befejezett legyen, így az egész rendszer stabil, tartós és ellenálló marad minden külső nyomással vagy mozgással szemben.",
+    "time_remaining": "Hátralévő idő",
+    "weld_skillbar_title": "Hegesztés",
+    "weld_skillbar_instructions": "Tartsd és engedd el az egérrel.",
+    "weld_skillbar_description": "Rögzítsd a fémet határozottan és biztonságosan, óvatosan hegesztve a varrásokat egyenként a pisztoly segítségével.",
+    "weld_skillbar_description_long": "Rögzítsd a fémet határozottan és biztonságosan, óvatosan hegesztve a varrásokat egyenként a pisztoly segítségével, ügyelve arra, hogy minden illesztés megfelelően igazított és teljesen összeolvasztott legyen, így az egész szerkezet stabil, tartós és ellenálló marad minden külső nyomással vagy mozgással szemben.",
+    "nails_skillbar_title": "Szögelés",
+    "nails_skillbar_instructions": "Üsd be a szöget a kalapáccsal.",
+    "nails_skillbar_description": "Rögzítsd a falat határozottan és biztonságosan, óvatosan beverve a szögeket egyenként a kalapács segítségével.",
+    "nails_skillbar_description_long": "Rögzítsd a falat határozottan és biztonságosan, óvatosan beverve a szögeket egyenként a kalapács segítségével, ügyelve arra, hogy minden szög megfelelően igazított és szorosan rögzített legyen, így az egész szerkezet stabil, tartós és ellenálló marad minden külső nyomással vagy mozgással szemben.",
+    "voltage_skillbar_title": "Feszültség",
+    "voltage_skillbar_instructions": "Tartsd egyensúlyban a kurzor mozgatásával.",
+    "voltage_skillbar_description": "Tartsd karban az elektromos áramot határozottan és biztonságosan, óvatosan kiegyenlítve a feszültségszinteket egyenként a vezérlőkkel.",
+    "voltage_skillbar_description_long": "Nyomd meg a [SPACE]-t a feszültség stabilizálásához. Tartsd karban az elektromos áramot határozottan és biztonságosan, óvatosan kiegyenlítve a feszültségszinteket egyenként a vezérlőkkel, ügyelve arra, hogy minden beállítás megfelelően kalibrált és teljesen stabilizált legyen, így az egész rendszer stabil, tartós és ellenálló marad minden külső ingadozással vagy zavarással szemben.",
+    "plaster_skillbar_title": "Vakolás",
+    "plaster_skillbar_instructions": "Tartsd és engedd el az egérrel.",
+    "plaster_skillbar_description": "Simítsd el a felületet határozottan és biztonságosan, óvatosan felhordva a vakolatot egyenként a simítóval.",
+    "plaster_skillbar_description_long": "Simítsd el a felületet határozottan és biztonságosan, óvatosan felhordva a vakolatot egyenként a simítóval, ügyelve arra, hogy minden réteg megfelelően elterített és teljesen lefedett legyen, így az egész fal stabil, tartós és ellenálló marad minden külső nyomással vagy mozgással szemben."
+  }
+}
